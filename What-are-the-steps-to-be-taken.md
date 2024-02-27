@@ -3,7 +3,7 @@ We can use Create React App of course, but instead of using so much heavy load o
 Alternatively there is a package called react-scripts that will also help us achieve the same effect, but then again, it is heavy as well.
 In this repository, you learn to use the Webpack and configure it.
 
-# Steps:
+# Steps
 1. Initialize the repo with npm as `npm init` to create package.json. It will ask for credentials for the project so do the needful.
 2. Go to the project folder and install the following npm packages:
   - For React:
